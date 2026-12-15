@@ -1,4 +1,4 @@
-# Akvelon_Coding_Assignment# Akvelon Coding Task - FizzBuzz
+# Akvelon Coding Task - FizzBuzz
 
 A C# console application that implements a word-based
 FizzBuzz detection algorithm.
